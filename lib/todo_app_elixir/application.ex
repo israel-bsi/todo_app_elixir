@@ -9,6 +9,7 @@ defmodule TodoAppElixir.Application do
   def start(_type, _args) do
     children = [
       TodoAppElixirWeb.Telemetry,
+      TodoAppElixir.Repo,
       {DNSCluster, query: Application.get_env(:todo_app_elixir, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: TodoAppElixir.PubSub},
       # Start a worker by calling: TodoAppElixir.Worker.start_link(arg)

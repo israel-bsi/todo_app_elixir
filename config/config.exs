@@ -62,3 +62,9 @@ config :phoenix, :json_library, Jason
 # Import environment specific config. This must remain at the bottom
 # of this file so it overrides the configuration defined above.
 import_config "#{config_env()}.exs"
+
+config :todo_app_elixir, TodoAppElixir.Repo,
+  database: "todo_app_elixir.db",
+  priv: "priv/repo"
+
+config :todo_app_elixir, ecto_repos: [TodoAppElixir.Repo]

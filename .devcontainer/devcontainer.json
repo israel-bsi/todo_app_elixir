@@ -1,0 +1,16 @@
+{
+  "name": "Ambiente Elixir",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [4000],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "JakeBecker.elixir-ls",
+        "phoenixframework.phoenix"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}

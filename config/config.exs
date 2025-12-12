@@ -45,6 +45,7 @@ config :tailwind,
   version: "4.1.12",
   todo_app_elixir: [
     args: ~w(
+      --config=tailwind.config.js
       --input=assets/css/app.css
       --output=priv/static/assets/css/app.css
     ),
